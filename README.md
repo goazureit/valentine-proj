@@ -31,7 +31,3 @@ Edit `src/letters/index.js` and add new entries:
 npm run build
 ```
 4. Push the `build` folder to the `gh-pages` branch or use GitHub Actions
-
-## Example Codes
-
-- `0214` - Valentine's Day letter (included as example)
